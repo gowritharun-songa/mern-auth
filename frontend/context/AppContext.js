@@ -8,7 +8,7 @@ const AppContext = createContext();
 export const AppContextProvider = ({ children }) => {
   axios.defaults.withCredentials = true;
 
-  const backendUrl = "http://localhost:5001";
+  const backendUrl = "YOUR_BACKEND_URL";
   const [isLoggedin, setIsLoggedin] = useState(false);
   const [userData, setUserData] = useState(null);
 
