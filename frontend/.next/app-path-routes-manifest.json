@@ -1,0 +1,8 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/email-verify/page": "/email-verify",
+  "/login/page": "/login",
+  "/page": "/",
+  "/reset-password/page": "/reset-password"
+}
